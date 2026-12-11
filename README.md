@@ -9,7 +9,7 @@ python3 main.py path/to/data
 python3 -m pytest -q
 ```
 
-Use the replacement downloads to populate those directories:
+The coursework data directory must contain the following files:
 
 - Emissions/ATLANTIC.nc
 - GC_Output/atlantic_data_v2.npz, base_data_v2.npz, c48_grid.nc4 and Population_2015_c48.nc
@@ -48,7 +48,7 @@ Then check that annual cruise CO2 in kg equals 3.16 times annual fuel in kg.
   expm1(g × distance / (efficiency × heating value × L/D)). Arrival mass
   includes payload and reserve. Engine-reference fuel flow is half the
   aircraft flow. Multiply the cruise EI by total aircraft fuel. All annual
-  totals cover 365 daily round trips. The cruise settings and provisional
+  totals cover 365 daily round trips. The cruise settings and
   particle interpolation are documented in config/legacy_basic.json.
 - **Composition.** Specification pp. 4–6. Subtract baseline from case in
   float64. Scale by annual route NOx / 28,100,000 kg on the NO2 mass basis.
@@ -86,17 +86,15 @@ Then check that annual cruise CO2 in kg equals 3.16 times annual fuel in kg.
   impacts need additional response information. The basic accounting case
   holds signed contrail EF fixed while the true SAF response is unresolved.
 
-Check course AI-use and disclosure requirements with the lecturer. These
-calculations and source files should be reviewed before submission.
+See [AI assistance and source attribution](AI_ASSISTANCE.md) for the disclosure.
 
 ## Verification and decision sensitivity
 
-The replacement atmospheric archives' cell areas match the grid exactly.
+The atmospheric archives' cell areas match the grid exactly.
 Population counts equal density × cell area and sum to 7.3493 billion.
-The 12 replacement contrail archives are byte-identical to the earlier copies.
 An independent one-leg fuel spot check gives 15,233.57 kg. Integrating the
 mapped density over cell areas recovers 11,120,510.36 kg per year. The
-36-test suite covers the existing calculation stages and new composition
+36-test suite covers the calculation stages, including composition
 unit and mortality checks. The three generated maps were visually inspected.
 
 In the fixed-EF case the avoided environmental damage is USD 3.133m/year
@@ -222,10 +220,8 @@ difference and preserves the same health, fuel-price and valuation inputs.
 
 ### Lecturer clarification on nvPM
 
-Seb confirmed by email that the documented basic nvPM interpolation is
-acceptable for this coursework because the advanced component is contrail
-estimation. He left the SAF nvPM mass treatment to the student, provided the
-choice is justified.
+The lecturer confirmed that the basic nvPM interpolation is suitable
+when contrail estimation is the advanced method.
 
 The main assessment specifies a 50% reduction in particle number and leaves
 SAF nvPM mass unquantified. Particle mass equals particle count multiplied by

@@ -99,7 +99,7 @@ def summarize(series: ContrailYear, flights_per_day: int = 2) -> dict:
         "route_identity_note": (
             "ATLANTIC archive does not end within 0.05 degrees of the BOS coordinate "
             "in Tutorial 1 p22 (approximately [-71.00528,42.36306]). Results describe "
-            "the prescribed archive pending lecturer clarification."
+            "the supplied archive trajectory."
             if series.route_code == "ATLANTIC" and not np.allclose(
                 series.waypoints_lon_lat[-1], [-71.00528, 42.36306], rtol=0, atol=.05)
             else "Route identity must be checked against source provenance."

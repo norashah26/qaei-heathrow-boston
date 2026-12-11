@@ -64,7 +64,7 @@ def calculate(config):
                 'Constant ISA altitude, Mach, L/D and overall efficiency; mean cruise fuel flow used for all EIs.',
                 'Same representative fuel burn/emissions on outbound and return legs; 730 flights/year.',
                 'MTOW and tank checks are necessary, not sufficient: pre-cruise fuel/runway/payload limits not modelled.',
-                'nvPM is reference-flow log/log interpolation, not MEEM; cruise correction requires lecturer confirmation.',
+                'nvPM uses log-log interpolation at the equivalent reference flow without an additional ambient correction.',
                 'SAF: unchanged fuel burn/CO2 under controlled assumptions, NOx ×0.95, particle number ×0.5; mass unspecified.',
                 'True BOS tutorial coordinate used; supplied contrail archive has a different endpoint.',
                 'NOx expressed as NO2-equivalent mass, not nitrogen mass; no NOx climate factor applied here.']}

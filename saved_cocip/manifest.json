@@ -71,7 +71,7 @@
       "fuel_energy": "43.2 MJ/kg and efficiency-based Breguet form: Tutorial 1 p7 handwritten example; CO2 EI: p8.",
       "assumed_inputs": "11 km altitude; 50,000 kg operating empty mass; 100 kg per occupied seat; zero cargo; 3,000 kg reserve; efficiency 0.30; dry atmosphere. These are provisional modelling inputs, not verified airline data.",
       "installation_and_humidity": "DuBois & Paynter BFFM2 as implemented in pycontrails 0.66.0 gaseous.py; q_ref=0.00634. Tutorial handwriting rounds q_ref to 0.0063.",
-      "nvpm": "Provisional BFFM2-style equivalent-fuel-flow/log-log interpolation; no additional ambient EI correction. Lecturer confirmation needed; not MEEM."
+      "nvpm": "Basic BFFM2-style log-log interpolation using equivalent reference fuel flow, with no additional ambient correction to the emission index."
     }
   },
   "pycontrails": "0.66.0",
