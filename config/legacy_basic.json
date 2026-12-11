@@ -1,0 +1,27 @@
+{
+  "airline": "legacy", "aircraft": "A321neo", "engine": "PW1130G-JM (PW1100G family)",
+  "engine_uid": "01P22PW165", "engine_count": 2,
+  "origin_lat_lon_deg": [51.4775, -0.4613888888888889],
+  "destination_lat_lon_deg": [42.363055555555555, -71.00638888888889],
+  "seats": 206, "load_factor": 0.8, "mach": 0.78, "lift_to_drag": 20.0,
+  "maximum_takeoff_mass_kg": 97000.0, "fuel_capacity_kg": 26300.0,
+  "cruise_altitude_m": 11000.0, "operating_empty_mass_kg": 50000.0,
+  "passenger_and_baggage_mass_kg": 100.0, "cargo_mass_kg": 0.0,
+  "reserve_fuel_kg": 3000.0, "overall_efficiency": 0.3,
+  "fuel_lower_heating_value_J_kg": 43200000.0,
+  "specific_humidity_kg_kg": 0.0, "co2_ei_kg_kg": 3.16,
+  "days_per_year": 365, "flights_per_day": 2,
+  "engine_modes": ["idle", "approach", "climb_out", "takeoff"],
+  "engine_fuel_flow_kg_s": [0.099, 0.279, 0.839, 1.023],
+  "installation_factors": [1.1, 1.02, 1.013, 1.01],
+  "engine_nox_ei_g_kg": [5.74, 10.79, 22.01, 28.88],
+  "engine_nvpm_mass_ei_mg_kg": [2.7, 0.4, 31.4, 37.7],
+  "engine_nvpm_number_ei_per_kg": [325000000000000.0, 40700000000000.0, 401000000000000.0, 312000000000000.0],
+  "provenance": {
+    "course_inputs": "Tutorial 1 pp17,21,22; specification p1. Engine arrays ordered idle, approach, climb-out, takeoff.",
+    "fuel_energy": "43.2 MJ/kg and efficiency-based Breguet form: Tutorial 1 p7 handwritten example; CO2 EI: p8.",
+    "assumed_inputs": "11 km altitude; 50,000 kg operating empty mass; 100 kg per occupied seat; zero cargo; 3,000 kg reserve; efficiency 0.30; dry atmosphere. These are provisional modelling inputs, not verified airline data.",
+    "installation_and_humidity": "DuBois & Paynter BFFM2 as implemented in pycontrails 0.66.0 gaseous.py; q_ref=0.00634. Tutorial handwriting rounds q_ref to 0.0063.",
+    "nvpm": "Provisional BFFM2-style equivalent-fuel-flow/log-log interpolation; no additional ambient EI correction. Lecturer confirmation needed; not MEEM."
+  }
+}

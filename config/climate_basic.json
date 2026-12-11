@@ -1,0 +1,16 @@
+{
+  "metric": "GWP100",
+  "nox_gwp_kg_co2e_per_kg_NO2": 34.7,
+  "contrail_erf_rf_ratio": 0.42,
+  "co2_agwp100_yr_W_m2_per_kg": 8.8e-14,
+  "earth_surface_area_m2": 5.1e14,
+  "seconds_per_metric_year": 31536000.0,
+  "contrail_distance_convention": "EF_per_km_scaled_to_mission_distance",
+  "sources": {
+    "NOx": "Tutorial 2 p24: 34.7 on NO2 basis; approximately 114*(14/46), consistent with Lee et al. Table 5 and nitrogen convention. Do not convert input to kg N and also apply 34.7.",
+    "contrails": "Tutorial 4 p4 handwritten equation: EF*0.42/(AGWP100*Earth area*seconds/year). Constants retained at course precision; 365-day seconds conversion follows Teoh et al. 2024 equations 11–12.",
+    "distance_scaling": "Specification p5: mean daily EF divided by archive distance gives EF/km. Multiply by annual mission distance. Also retain native-archive result; endpoint/weather discrepancy remains.",
+    "Lee": "https://repository.library.noaa.gov/view/noaa/45026/noaa_45026_DS1.pdf",
+    "Teoh": "https://acp.copernicus.org/articles/24/6071/2024/"
+  }
+}

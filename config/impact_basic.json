@@ -1,0 +1,13 @@
+{
+  "reference_nox_kg_as_NO2": 28100000,
+  "pm_adult_population_fraction": 0.65,
+  "pm_baseline_death_rate": 0.007,
+  "pm_rr_per_ug_m3": 1.01,
+  "ozone_respiratory_death_rate": 0.00049,
+  "ozone_rr_per_10_ppbv": 1.14,
+  "scc_usd2024_per_t": 226,
+  "vsl_usd2024": 17100000,
+  "jet_fuel_usd2024_per_us_gallon": 2.338,
+  "fuel_density_kg_per_l": 0.8,
+  "saf_price_multiplier": 2
+}

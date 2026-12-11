@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+references/
+.DS_Store
+
+Results_Basic/
+Results_Advanced/
+Pilot_CoCiP*/

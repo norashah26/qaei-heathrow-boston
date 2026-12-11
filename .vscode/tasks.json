@@ -1,0 +1,73 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Generate QAEI basic and advanced results",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python3",
+      "args": [
+        "main.py",
+        "data"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "MPLBACKEND": "Agg",
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true
+      }
+    },
+    {
+      "label": "Run QAEI CoCiP one-flight pilot",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python3",
+      "args": [
+        "-u",
+        "cocip_pilot.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "MPLBACKEND": "Agg",
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true
+      }
+    },
+    {
+      "label": "Run QAEI CoCiP full year",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python3",
+      "args": [
+        "-u",
+        "cocip_year.py",
+        "data"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "MPLBACKEND": "Agg",
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "clear": true
+      }
+    }
+  ]
+}
